@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Koala Web - Futuristic Solutions</title>
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600&family=Roboto:wght@300;400&display=swap" rel="stylesheet">
+  <!-- Iconos -->
+  <script src="https://kit.fontawesome.com/your-kit-id.js" crossorigin="anonymous"></script>
+  <style>
+    body {
+      font-family: 'Roboto', sans-serif;
+      background-color: #0e0e10;
+      color: #e5e5e5;
+      overflow-x: hidden;
+    }
+    h1, h2, h3 {
+      font-family: 'Orbitron', sans-serif;
+      color: #00f5ff;
+      letter-spacing: 1px;
+    }
+    /* HERO con fondo animado */
+    #particles-js {
+      position: absolute;
+      width: 100%;
+      height: 100vh;
+      background: #0e0e10;
+      top: 0;
+      left: 0;
+      z-index: 0;
+    }
+    .hero {
+      position: relative;
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      text-align: center;
+      z-index: 1;
+      padding: 0 20px;
+    }
+    .btn-neon {
+      background: transparent;
+      border: 2px solid #00f5ff;
+      color: #00f5ff;
+      transition: 0.3s;
+    }
+    .btn-neon:hover {
+      background: #00f5ff;
+      color: #0e0e10;
+      box-shadow: 0 0 15px #00f5ff;
+    }
+    section {
+      padding: 80px 0;
+      position: relative;
+      z-index: 1;
+    }
+    .card {
+      background: #141418;
+      border: none;
+      color: #e5e5e5;
+      transition: 0.3s;
+    }
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 0 20px rgba(0, 245, 255, 0.2);
+    }
+    .testimonial {
+      background: #141418;
+      border-left: 3px solid #00f5ff;
+      padding: 20px;
+      margin-bottom: 20px;
+    }
+    footer {
+      background: #0e0e10;
+      border-top: 1px solid #222;
+      color: #777;
+      padding: 20px 0;
+    }
+    footer a {
+      color: #00f5ff;
+      margin: 0 10px;
+    }
+    .img-service, .img-product, .img-about {
+      border-radius: 12px;
+      margin-bottom: 15px;
+      width: 100%;
+      object-fit: cover;
+    }
+    .form-control, .form-control:focus {
+      background: #141418;
+      border: 1px solid #00f5ff;
+      color: #e5e5e5;
+    }
+    .form-label {
+      color: #00f5ff;
+    }
+  </style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg fixed-top bg-dark">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="#">KOALA<span style="color:#00f5ff;">WEB</span></a>
+    <button class="navbar-toggler bg-light" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="nav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link text-white" href="#services">Servicios</a></li>
+        <li class="nav-item"><a class="nav-link text-white" href="#products">Productos</a></li>
+        <li class="nav-item"><a class="nav-link text-white" href="#about">Nosotros</a></li>
+        <li class="nav-item"><a class="nav-link text-white" href="#testimonials">Testimonios</a></li>
+        <li class="nav-item"><a class="nav-link text-white" href="#contact">Contacto</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO con partículas -->
+<div id="particles-js"></div>
+<header class="hero">
+  <h1>Koala Web</h1>
+  <p>Soluciones digitales minimalistas y futuristas que transforman tu negocio</p>
+  <a href="#services" class="btn btn-neon btn-lg mt-3">Explorar</a>
+</header>
+
+<!-- SERVICIOS -->
+<section id="services" class="container text-center">
+  <h2 class="mb-5">Servicios</h2>
+  <div class="row g-4">
+    <div class="col-md-4">
+      <img src="https://images.unsplash.com/photo-1487058792275-0ad4aaf24ca7" class="img-service" alt="Innovación Web">
+      <h4>Innovación Web</h4>
+      <p>Diseño y desarrollo de sitios web futuristas con enfoque en rendimiento y seguridad.</p>
+    </div>
+    <div class="col-md-4">
+      <img src="https://images.unsplash.com/photo-1518770660439-4636190af475" class="img-service" alt="Marketing Inteligente">
+      <h4>Marketing Inteligente</h4>
+      <p>Estrategias digitales basadas en análisis de datos e inteligencia artificial.</p>
+    </div>
+    <div class="col-md-4">
+      <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b" class="img-service" alt="Transformación Digital">
+      <h4>Transformación Digital</h4>
+      <p>Consultoría y herramientas innovadoras para llevar tu empresa al siguiente nivel.</p>
+    </div>
+  </div>
+</section>
+
+<style>
+  .img-product {
+    width: 100%;
+    height: 200px; /* todas iguales */
+    object-fit: cover; /* recorta sin deformar */
+    border-radius: 12px;
+    margin-bottom: 15px;
+  }
+</style>
+
+<style>
+  .img-product {
+    width: 100%;
+    height: 220px; /* 🔹 todas iguales */
+    object-fit: cover; /* recorta sin deformar */
+    border-radius: 12px;
+    margin-bottom: 15px;
+  }
+</style>
+
+<!-- PRODUCTOS -->
+<section id="products" class="bg-dark text-center">
+  <div class="container">
+    <h2 class="mb-5">Productos</h2>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <img src="https://images.pexels.com/photos/4974915/pexels-photo-4974915.jpeg?auto=compress&cs=tinysrgb&w=600" 
+             class="img-product" alt="Starter Pack">
+        <h5>Starter Pack</h5>
+        <p>Página web minimalista con diseño responsivo.</p>
+        <p class="fw-bold text-info">$400 USD</p>
+      </div>
+      <div class="col-md-4">
+        <img src="https://images.pexels.com/photos/5473952/pexels-photo-5473952.jpeg?auto=compress&cs=tinysrgb&w=600" 
+             class="img-product" alt="Pro Business">
+        <h5>Pro Business</h5>
+        <p>Sitio corporativo futurista con SEO y blog integrado.</p>
+        <p class="fw-bold text-info">$900 USD</p>
+      </div>
+      <div class="col-md-4">
+        <img src="https://images.pexels.com/photos/8386440/pexels-photo-8386440.jpeg?auto=compress&cs=tinysrgb&w=600" 
+             class="img-product" alt="E-commerce AI">
+        <h5>E-commerce AI</h5>
+        <p>Tienda online con inteligencia artificial y analítica avanzada.</p>
+        <p class="fw-bold text-info">$2000 USD</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- NOSOTROS -->
+<section id="about" class="py-5 bg-dark text-light">
+  <div class="container">
+    <h2 class="text-center mb-4">Quiénes Somos</h2>
+    <p class="lead text-center mb-5">
+      En <span class="text-info fw-bold">Koala Web</span> somos una empresa innovadora especializada en soluciones digitales futuristas. 
+      Creamos experiencias web modernas y minimalistas que potencian la presencia en línea de nuestros clientes, 
+      ayudándoles a crecer en un mercado cada vez más competitivo y digitalizado.
+    </p>
+
+    <div class="row g-4">
+      <!-- Misión -->
+      <div class="col-md-4">
+        <div class="p-4 bg-secondary bg-opacity-25 rounded-3 h-100 text-center">
+          <img src="https://images.pexels.com/photos/3184292/pexels-photo-3184292.jpeg?auto=compress&cs=tinysrgb&w=600" 
+               alt="Misión" class="mb-3 rounded img-fluid" style="height:180px; object-fit:cover; width:100%;">
+          <h4 class="text-info">Misión</h4>
+          <p>
+            Nuestra misión es ofrecer soluciones tecnológicas accesibles, innovadoras y escalables que permitan a empresas 
+            y emprendedores transformar sus ideas en realidades digitales. Nos enfocamos en crear páginas web y plataformas 
+            que combinen estética minimalista, diseño futurista y funcionalidad avanzada.
+          </p>
+        </div>
+      </div>
+
+      <!-- Visión -->
+      <div class="col-md-4">
+        <div class="p-4 bg-secondary bg-opacity-25 rounded-3 h-100 text-center">
+          <img src="https://images.pexels.com/photos/3861969/pexels-photo-3861969.jpeg?auto=compress&cs=tinysrgb&w=600" 
+               alt="Visión" class="mb-3 rounded img-fluid" style="height:180px; object-fit:cover; width:100%;">
+          <h4 class="text-info">Visión</h4>
+          <p>
+            Ser reconocidos en Latinoamérica como líderes en el desarrollo de soluciones web inteligentes, 
+            destacándonos por la innovación, el uso de tecnologías emergentes y la capacidad de anticiparnos 
+            a las necesidades digitales de nuestros clientes.
+          </p>
+        </div>
+      </div>
+
+      <!-- Objetivos -->
+      <div class="col-md-4">
+        <div class="p-4 bg-secondary bg-opacity-25 rounded-3 h-100 text-center">
+          <img src="https://images.pexels.com/photos/697662/pexels-photo-697662.jpeg?auto=compress&cs=tinysrgb&w=600" 
+             alt="Objetivos" class="mb-3 rounded img-fluid" style="height:180px; object-fit:cover; width:100%;">
+    <h4 class="text-info">Objetivos</h4>
+    <ul class="text-start">
+      <li>Desarrollar proyectos web con metodologías ágiles y eficientes.</li>
+      <li>Incorporar tecnologías futuristas en cada solución.</li>
+      <li>Fomentar la transformación digital en pequeñas y medianas empresas.</li>
+      <li>Ofrecer soporte y acompañamiento continuo a nuestros clientes.</li>
+      <li>Ser referentes en creatividad, innovación y calidad en el desarrollo web.</li>
+    </ul>
+  </div>
+</div>
+
+
+
+
+<!-- TESTIMONIOS -->
+<section id="testimonials" class="py-5 bg-light">
+  <div class="container text-center">
+    <h2 class="mb-5">Testimonios</h2>
+    <div class="row g-4">
+      
+      <div class="col-md-4">
+        <div class="card h-100 shadow-sm border-0">
+          <img src="https://images.pexels.com/photos/774909/pexels-photo-774909.jpeg?auto=compress&cs=tinysrgb&w=600" 
+               class="card-img-top rounded-circle mx-auto mt-3" alt="Cliente A" style="width:100px; height:100px; object-fit:cover;">
+          <div class="card-body">
+            <p class="card-text">"Gracias a Koala Web logramos lanzar nuestra página en tiempo récord. Su equipo es altamente profesional."</p>
+            <h6 class="fw-bold">TechNova Inc.</h6>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card h-100 shadow-sm border-0">
+          <img src="https://images.pexels.com/photos/220453/pexels-photo-220453.jpeg?auto=compress&cs=tinysrgb&w=600" 
+               class="card-img-top rounded-circle mx-auto mt-3" alt="Cliente B" style="width:100px; height:100px; object-fit:cover;">
+          <div class="card-body">
+            <p class="card-text">"Nuestro e-commerce tuvo un rediseño futurista que encantó a nuestros clientes. ¡100% recomendados!"</p>
+            <h6 class="fw-bold">FutureShop S.A.</h6>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card h-100 shadow-sm border-0">
+          <img src="https://images.pexels.com/photos/2379005/pexels-photo-2379005.jpeg?auto=compress&cs=tinysrgb&w=600" 
+               class="card-img-top rounded-circle mx-auto mt-3" alt="Cliente C" style="width:100px; height:100px; object-fit:cover;">
+          <div class="card-body">
+            <p class="card-text">"Su capacidad de innovación y soporte técnico nos permitió crecer en el mercado digital."</p>
+            <h6 class="fw-bold">NeonCloud Ltda.</h6>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- CONTACTO -->
+<section id="contact" class="container text-center">
+  <h2 class="mb-5">Contacto</h2>
+  <div class="row justify-content-center">
+    <div class="col-md-6">
+      <form>
+        <div class="mb-3">
+          <label for="nombre" class="form-label">Nombre</label>
+          <input type="text" class="form-control" id="nombre" placeholder="Escribe tu nombre">
+        </div>
+        <div class="mb-3">
+          <label for="correo" class="form-label">Correo electrónico</label>
+          <input type="email" class="form-control" id="correo" placeholder="ejemplo@correo.com">
+        </div>
+        <div class="mb-3">
+          <label for="peticion" class="form-label">Petición</label>
+          <textarea class="form-control" id="peticion" rows="4" placeholder="Escribe tu mensaje"></textarea>
+        </div>
+        <button type="submit" class="btn btn-neon">Enviar</button>
+      </form>
+      <p class="mt-4"><i class="fas fa-map-marker-alt"></i> Bogotá, Colombia</p>
+      <p><i class="fas fa-phone"></i> +57 319 418 0615</p>
+      <p><i class="fas fa-envelope"></i> recursosinteligentes@koalaweb.com</p>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="text-center">
+  <p>© 2025 Koala Web - Innovación Digital</p>
+  <div>
+    <a href="#"><i class="fab fa-facebook"></i></a>
+    <a href="#"><i class="fab fa-twitter"></i></a>
+    <a href="#"><i class="fab fa-linkedin"></i></a>
+  </div>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<!-- Particles.js -->
+<script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+<script>
+  particlesJS("particles-js", {
+    "particles": {
+      "number": {"value": 80},
+      "color": {"value": "#00f5ff"},
+      "shape": {"type": "circle"},
+      "opacity": {"value": 0.5},
+      "size": {"value": 3},
+      "line_linked": {"enable": true,"distance": 150,"color": "#00f5ff","opacity": 0.4,"width": 1},
+      "move": {"enable": true,"speed": 2}
+    },
+    "interactivity": {
+      "events": {"onhover": {"enable": true,"mode": "grab"}},
+      "modes": {"grab": {"distance": 140,"line_linked": {"opacity": 1}}}
+    }
+  });
+</script>
+</body>
+</html>
